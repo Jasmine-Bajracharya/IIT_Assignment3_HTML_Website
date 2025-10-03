@@ -1,0 +1,17 @@
+.uses-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.uses-section > div {
+  width: 45%;
+}
+
+.uses-section img {
+  width: -webkit-fill-available;
+  height: 300px;
+  border-radius: 20px;
+}

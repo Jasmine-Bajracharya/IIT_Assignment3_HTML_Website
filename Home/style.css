@@ -1,0 +1,21 @@
+.content {
+  font-size: 18px;
+  font-weight: 300;
+  margin-top: 20px;
+  text-align: center !important;
+}
+
+table,
+th,
+td {
+  border-collapse: collapse;
+  border: 1px solid black;
+}
+th,
+td {
+  padding: 20px;
+}
+
+thead {
+  background-color: #acacac;
+}

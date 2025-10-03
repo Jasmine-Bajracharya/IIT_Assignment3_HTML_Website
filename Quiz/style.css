@@ -1,0 +1,24 @@
+#quiz-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.submit-btn {
+  background-color: #dcdcdc;
+  color: #000000;
+  border-radius: 20px;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  cursor: pointer;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: end;
+  width: 80%;
+}
