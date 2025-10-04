@@ -176,7 +176,6 @@ function onQuizSubmit() {
         { questionId: i, selectedOptionId: selectedIndex },
       ];
     } else {
-      console.log(`Question ${i} has no selection`);
       answers = [...answers, { questionId: i, selectedOptionId: 0 }];
     }
   }

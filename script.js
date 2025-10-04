@@ -1,5 +1,4 @@
-// To render the navigation bar from nav.html in order to remove redeundant code for the nav bar in each page, dynamically rendering the content in the content-area
-
+// To render the navigation bar from nav.html in order to remove redeundant code for the nav bar in each page, I have chosen to dynamically render the content in the content-area using JS
 document.addEventListener("DOMContentLoaded", () => {
   let depth = window.location.pathname.split("/").length - 2;
   let pathToRoot = "../".repeat(depth);
@@ -12,6 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     .catch((error) => console.error("Error loading navigation:", error));
 });
 
+// To load the content of index.html from homw into the home page initially and by default.
 loadContent("/Home/index.html", "New Era of AI. Are we finished?");
 
 // Function to load content into .content-area
@@ -74,6 +74,7 @@ function loadContent(filePath, title) {
     });
 }
 
+// Loading and changing the header dynamically while the page changes
 function toggleHeader(filePath) {
   const mainHeader = document.getElementById("page-header-main");
   const inlineHeader = document.getElementById("page-header-inline");
@@ -90,6 +91,7 @@ function toggleHeader(filePath) {
 function handleHeaderTitle(title) {
   const headers = document.querySelectorAll(".header-title");
 
+  // For each is used because layout differs in main.html and other pages, therefore the position of headers and their styles differ because of which the looping is required
   headers.forEach((header) => {
     header.textContent = title;
   });

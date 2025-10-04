@@ -9,12 +9,11 @@
   top: 50%;
   left: 60%;
   transform: translate(-50%, -50%);
-  border: 1px solid #ccc;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   padding: 40px;
   width: 500px;
   border-radius: 6px;
-  background: #fff;
+  background: #ffffff;
 }
 
 .contact-form label {
@@ -26,7 +25,7 @@
 .contact-form textarea {
   width: 95%;
   padding: 8px;
-  border: 1px solid #bbb;
+  border: 1px solid #acacac;
   border-radius: 4px;
   margin-bottom: 10px;
 }
