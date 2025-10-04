@@ -40,7 +40,7 @@ let questions = [
       },
       {
         id: 4,
-        option: "whauwhauwA superintelligent AI that rules the worldhauwhau",
+        option: "A superintelligent AI that rules the world",
       },
     ],
     correctOption: 2,
